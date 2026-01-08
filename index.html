@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemblem - Tactical Roguelike</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #2c3e50;
+            font-family: 'Courier New', monospace;
+            color: #ecf0f1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            margin: 0 0 10px 0;
+            color: #f39c12;
+        }
+        #gameCanvas {
+            border: 4px solid #34495e;
+            background: #1a1a1a;
+            cursor: pointer;
+        }
+        #info {
+            margin-top: 10px;
+            padding: 10px;
+            background: #34495e;
+            border-radius: 5px;
+            min-width: 600px;
+            text-align: center;
+        }
+        .status {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>⚔️ POKEMBLEM ⚔️</h1>
+    <canvas id="gameCanvas" width="600" height="600"></canvas>
+    <div id="info">
+        <div class="status" id="turnInfo">Turn: Player</div>
+        <div class="status" id="selectedInfo">Select a Pokémon to move or attack</div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
